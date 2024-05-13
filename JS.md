@@ -97,3 +97,18 @@ console.log(...arr) // 1 2 3 출력
 ```js
 let newArr = [...arr, 4]
 ```
+
+## 템플릿 리터럴
+파이썬 f나 format같은 느낌
+```js
+console.log(`hello world ${name}`)
+```
+멀티라인을 지원한다.
+```js
+console.log(`
+    Hello
+        My name is JS!!!
+
+        Nice to meet you!!!
+`);
+
