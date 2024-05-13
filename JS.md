@@ -31,3 +31,51 @@ String(123) // "123"이 된다
 ```js
 Number("123") // 123이 된다
 ```
+
+# ES6 문법
+## 구조분해할당
+```js
+let [value1, value2] = [1, 'new']
+```
+value1에는 1이, value2에는 'new'가 할당된다.
+
+
+```js
+let arr = [1, 2, 3]
+let [a,b,c,d] = arr 
+```
+
+d는 undefined가 된다.
+
+```js
+let arr = [1, 2, 3]
+let [a,b,c,d=4] = arr 
+```
+
+위와 같이 하면 d는 초기값으로 4가 들어간다. 만약 arr에 요소가 4개라면 d에는 arr의 3번째 요소가 할당된다.
+
+객체도 구조분해할당이 가능하다
+```js
+let user = {
+    name:"hahaha",
+    age:30
+}
+
+let {name, age} = user // 반드시 객체의 key값을 변수명으로 넣어줘야한다.
+```
+name과 age라는 변수에 user객체의 name,age key의 값이 할당된다. name은 string, age는 number데이터형이다.
+새로운 이름으로 할당하고자하면 아래와 같이 진행한다.
+
+```js
+let { name: newname, age:newage } = user
+```
+
+객체도 없는 속성을 할당하면 undefined가 할당된다.
+```js
+let { name, age, birthday } = user // birthday는  user에 없는 속성으로 undefined
+```
+
+default값을 설정할 수도 있다. 속성이 존재하면 user 객체의 속성값을 할당되고 없으면(undefined) default값이 할당된다.
+```js
+let { name, age, birthday="today" } = user 
+```
