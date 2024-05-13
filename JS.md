@@ -79,3 +79,21 @@ default값을 설정할 수도 있다. 속성이 존재하면 user 객체의 속
 ```js
 let { name, age, birthday="today" } = user 
 ```
+
+## 단축 속성명
+key와 value에 오는 변수명이 동일하면 생략이 가능하다.
+```js
+const name="hahah"
+const age = "30"
+
+const obj = {name, age} // obj에 name을 키로 name이라는 변수의 값을 값으로..... 가진 객체를 할당함.
+
+## 전개구문 spread operator
+```js
+let arr = [1,2,3]
+console.log(...arr) // 1 2 3 출력
+```
+구조를 변경하고 싶을때 사용한다. 예를들어 위에 arr에서 4를 추가하고 싶을때 push등을 사용해도 되지만 아래와 같이 가능하다
+```js
+let newArr = [...arr, 4]
+```
