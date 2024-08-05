@@ -35,7 +35,7 @@ class CustomEvent(Event):
 class ThreadEngine(Engine):
     def __init__(self):
         super().__init__()
-        self.github = getDataFromGithub.GitSync('cae.github.samsungds.net', 'v3', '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', os.path.expanduser(os.path.join('~', '.SFR_manage_system')))
+        self.github = getDataFromGithub.GitSync('주소', 'v3', '토큰', os.path.expanduser(os.path.join('~', '.SFR_manage_system')))
         
     def customEvent(self, evt):                                      # 3.1 customEvent 함수 실행됨
         if evt.code == Event.REPOS_GET:
